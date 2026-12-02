@@ -10,17 +10,18 @@ written notes as you play.
   </a>
 </p>
 
-Version 1.26.0 · free · for Macs with Apple silicon (M1 or later) ·
+Version 1.28.3 · free · for Macs with Apple silicon (M1 or later) ·
 signed and notarized by Apple · [all versions](https://github.com/meolsen/drumcoach/releases)
 
 ![DrumCoach after a run: the graded lesson, the lesson list and the live score](img/overview.png)
 
 ## What it does
 
-- **271 lessons** in four strands: rudiments and hand studies, feet and
-  independence drills, grooves, and fills, in five levels from first week to advanced.
-- **Build it up.** A groove that will not come together can be played one layer at a
-  time: hi-hat first, then the snare, then the bass drum a note at a time.
+- **280 lessons** in five strands: rudiments and hand studies, feet and
+  independence drills, grooves, fills, and whole songs, in five levels from first week to advanced.
+- **Build it up.** Any lesson that will not come together can be played in smaller steps:
+  a groove one layer at a time (hi-hat, then snare, then the bass drum a note at a time), a
+  rudiment one piece at a time.
 - **Grades every hit.** A green ring is on time, a yellow ring is early or
   late and shows which, a red note was missed, a blue ring is a stray hit.
   Each bar gets its own score.
@@ -87,8 +88,10 @@ You need a free GitHub account to post. [See what others have reported](https://
    and a twenty-second timing calibration. Do both: they make the scores fair.
 4. Press **?** in the app for the full manual, with pictures.
 
-To update, download the new version and replace the old one. Your progress is
-kept.
+From 1.27 on, DrumCoach updates itself: when a new version is ready, a small
+line in the bottom-left corner offers **Restart now**, or it installs the next
+time you quit. If you have 1.26 or older, download it once more by hand. Your
+progress is kept either way.
 
 ## Licence and credits
 
