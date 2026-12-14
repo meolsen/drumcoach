@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 328" role="img" aria-labelledby="title desc">
+  <title id="title">Weekly teacher’s report · Example</title>
+  <desc id="desc">At the same tempo the hand and kick moved from 28 to 17 milliseconds apart. Aim for 15 or less on two clean passes.</desc>
+  <rect width="980" height="328" rx="24" fill="#182133"/>
+  <g font-family="system-ui, sans-serif" fill="#f7faff">
+    <text x="36" y="50" font-size="27" font-weight="700">Weekly teacher’s report</text>
+    <text x="941" y="48" text-anchor="end" font-size="15" font-weight="600" letter-spacing="2" fill="#b4c7f9">EXAMPLE</text>
+    <path d="M36 73H944" stroke="#424f68"/>
+    <text x="36" y="115" font-size="21" font-weight="650">Hand–kick gap · 80 bpm</text>
+    <g font-size="18" fill="#cfdaee">
+      <text x="36" y="166">Previous</text><text x="36" y="217">This week</text>
+      <rect x="156" y="149" width="252" height="20" rx="6" fill="#8eabff"/>
+      <rect x="156" y="200" width="153" height="20" rx="6" fill="#71e0bc"/>
+      <text x="419" y="166">28 ms</text><text x="320" y="217" fill="#71e0bc">17 ms</text>
+      <path d="M291 132V237" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="291" y="262" text-anchor="middle" font-size="16">Goal · 15 ms</text>
+      <text x="36" y="297" font-size="16">Smaller gaps mean the notes land closer together.</text>
+    </g>
+    <rect x="518" y="97" width="426" height="199" rx="17" fill="#26334e"/>
+    <text x="544" y="135" fill="#a8c1ff" font-size="17" font-weight="700">NEXT PRACTICE</text>
+    <text x="544" y="175" font-weight="700" font-size="23">Make it sound like one hit.</text>
+    <g font-size="18" fill="#e1e8f7">
+      <text x="544" y="211">Stay at 80 bpm. Listen for the kick</text>
+      <text x="544" y="237">under the hi-hat. Aim for two clean</text>
+      <text x="544" y="263">passes at 15 ms or less.</text>
+    </g>
+  </g>
+</svg>

@@ -8,10 +8,26 @@
   </a>
 </p>
 
-Version 1.36.0 · free · for Macs with Apple silicon (M1 or later) ·
+Version 1.37.0 · free · for Macs with Apple silicon (M1 or later) ·
 signed with Developer ID and notarized by Apple · [all versions](https://github.com/meolsen/drumcoach/releases)
 
-![DrumCoach after a run: the graded lesson, the lesson list and the live score](img/overview.png)
+## What changed since last week?
+
+Open **Coach → Weekly teacher’s report**. Compare weeks, see how your last assignment held up at the same tempo, and preview a practice built around what still needs work. The report separates your lesson grades from observations made while playing with music.
+
+![Illustrative weekly report showing a smaller hand–kick gap and a practice goal](weekly-example.svg)
+
+## Play along with your music
+
+Choose **Practice → Play Along → Start listening**, then switch to your favorite music player. Return to **Finish & review**. DrumCoach hears your kit over MIDI only. It can tell you when your cymbal tends to land before your kick. It can’t tell whether you played the right notes for the song.
+
+* Hear the steadiest passage and the one with the most variation. Slow the replay to 75% and listen for where the groove changes.
+* Give takes the same name to compare backbeats with similar spacing. Takes stay on your Mac and never affect lesson grades.
+* When a pattern stands out, choose **Use in my next 20 minutes** to test it against a written part.
+
+In a lesson, **Hear the difference** plays the written bar and your hits separately. **Tempo profile** shows where the kick and hi-hat start to pull apart as you speed up.
+
+![DrumCoach after a run](img/overview.png)
 
 ## Try a 20-minute practice
 
