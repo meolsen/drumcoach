@@ -1,8 +1,6 @@
 # DrumCoach
 
-A practice coach for electronic drum kits, for the Mac. Pick a lesson, hear
-it, play it with the click, and every hit from your kit is graded against the
-written notes as you play.
+**What should you practice tomorrow?** DrumCoach listens to your electronic kit over MIDI, marks each hit on the chart and uses your playing history to suggest the next exercise and tempo. Free for Apple silicon Macs. No account or subscription.
 
 <p>
   <a href="https://github.com/meolsen/drumcoach/releases/latest/download/DrumCoach-mac-arm64.dmg">
@@ -10,12 +8,24 @@ written notes as you play.
   </a>
 </p>
 
-Version 1.30.0 · free · for Macs with Apple silicon (M1 or later) ·
-signed and notarized by Apple · [all versions](https://github.com/meolsen/drumcoach/releases)
+Version 1.36.0 · free · for Macs with Apple silicon (M1 or later) ·
+signed with Developer ID and notarized by Apple · [all versions](https://github.com/meolsen/drumcoach/releases)
 
 ![DrumCoach after a run: the graded lesson, the lesson list and the live score](img/overview.png)
 
-## What it does
+## Try a 20-minute practice
+
+Choose **Practice → Today’s practice → 20 min practice**. Preview the steps and press Start when you’re ready. With enough history, Coach can pick a specific skill. Here’s how a session might go.
+
+* **Check the part.** Play snare sixteenths with the hi-hat pedal at 70 bpm. A 94% overall grade can include eight late pedal strokes. See the foot separately, including how many notes you missed.
+* **Use it in a groove.** Work on the motion, take it into a song, then check the same part at 70 bpm. Compare your first, latest and best attempts. Two consecutive passes that meet the goal can earn a 5 bpm increase next time.
+* **Come back tomorrow.** Open the practice journal to see the session report and add your own notes. If yesterday’s groove needed work, take a Cold Check before warming up.
+
+### How Coach adapts
+
+Recent form compares matching conditions, including tempo and timing window. Each comparable practice day gets half the weight of a day one week newer. Trend arrows need evidence from at least three comparable days. Open the weekly teacher’s report to compare weeks or pick up after time away.
+
+## More ways to practice
 
 - **280 lessons** in five strands: rudiments and hand studies, feet and
   independence drills, grooves, fills, and whole songs, in five levels from first week to advanced.
@@ -35,12 +45,11 @@ signed and notarized by Apple · [all versions](https://github.com/meolsen/drumc
   are ready.
 - **Coaches.** After each run: your score, the one thing most worth working
   on, and whether to go faster, again or slower. Coach tips go into detail.
-- **Drills.** Loop any bars, raise the tempo automatically after clean passes,
+- **Drills.** Drag across bars or choose From and Through. Raise the tempo after clean passes,
   drop the click out for a few bars, or climb a tempo ladder to find your top
   clean tempo.
 - **Keeps your history** for every lesson, and can print a graded run as a PDF.
-- **Private.** Everything stays on your Mac. The app makes no network
-  connections.
+- **Private.** Your scores and notes stay on your Mac. DrumCoach connects to GitHub for updates.
 
 ![The results card after a run](img/results.png)
 
